@@ -1,6 +1,9 @@
 # RQ1 -  Performance & Horizons
 
-## RQ1. How do external factors (e.g., weather, events, holidays) improve seat availability prediction accuracy across different prediction horizons (30 minutes, 1 hour, 3 hours, next day), and what does this imply for short-term operations versus passenger trip planning?
+## RQ1. How do external factors improve seat availability prediction accuracy across different prediction horizons?
+
+In detail,
+### "How do external factors (e.g., weather, events, holidays) improve seat availability prediction accuracy across different prediction horizons (30 minutes, 1 hour, 3 hours, next day), and what does this imply for short-term operations versus passenger trip planning?"
 
 
 ### 1. Load the data
