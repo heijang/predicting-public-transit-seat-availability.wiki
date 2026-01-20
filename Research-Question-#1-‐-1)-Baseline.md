@@ -239,7 +239,7 @@ next_day        base 51.403050 448.286101 -0.002243    36479
 
 ### 4. Evaluation (Results & Visualization)
 
-   `python -m src.model_trainer`
+   `python -m src.evaluate`
 
 ``` bash
 ======================================================================
